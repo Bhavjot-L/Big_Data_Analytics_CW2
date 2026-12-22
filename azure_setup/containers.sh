@@ -24,3 +24,10 @@ az storage container list \
     --account-name "$STORAGE_ACCOUNT" \
     --auth-mode login \
     --output table
+
+# For Phase 2 Streaming - Create Storage sink container
+az storage container create \
+  --name streaming-sink \
+  --account-name globalmartlake2026 \
+  --auth-mode login
+  
