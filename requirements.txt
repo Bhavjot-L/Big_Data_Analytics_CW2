@@ -3,3 +3,4 @@ delta-spark==3.2.1
 pandas
 requests
 azure-eventhub
+azure-functions
