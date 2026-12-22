@@ -84,10 +84,11 @@ async def stream_events():
 
 # 8. To run and display the event sent
 import time
-start_time = time.perf_counter()
-# To run the asynchronous event producer
-await stream_events()
-end_time = time.perf_counter()
-duration = end_time - start_time # Calculate total execution time
-print("Total duration:", round(duration, 2), "seconds")
-print("Events per second:", round(100 / duration, 2))
+if __name__ == "__main__":
+    start_time = time.perf_counter()
+    # To run the asynchronous event producer
+    await stream_events()
+    end_time = time.perf_counter()
+    duration = end_time - start_time # Calculate total execution time
+    print("Total duration:", round(duration, 2), "seconds")
+    print("Events per second:", round(100 / duration, 2))
