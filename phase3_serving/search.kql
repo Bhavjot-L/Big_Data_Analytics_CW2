@@ -1,0 +1,8 @@
+// Search the derived text for electronics categories
+ElectronicsSales
+// Has_any searches for either of the specified terms.
+| where summary_context has_any ("Smartphones", "Laptops")
+| project product_id, category, summary_context
+| take 10
+
+
