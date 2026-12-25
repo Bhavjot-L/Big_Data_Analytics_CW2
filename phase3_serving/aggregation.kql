@@ -1,0 +1,13 @@
+// Calculate price percentile and average satisfaction by category
+ElectronicsSales
+// To filter out non-positive product prices.
+| where primary_metric > 0
+// Group records by product category.
+| summarize
+    Price95thPercentile = percentile(primary_metric, 95),
+    AvgSatisfaction = avg(secondary_metric)
+    by category
+| project category,
+    Price95thPercentile = round(Price95thPercentile, 2),
+    AvgSatisfaction = round(AvgSatisfaction, 2)
+
