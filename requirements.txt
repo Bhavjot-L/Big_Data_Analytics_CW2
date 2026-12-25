@@ -4,3 +4,4 @@ pandas
 requests
 azure-eventhub
 azure-functions
+azure-cosmos
