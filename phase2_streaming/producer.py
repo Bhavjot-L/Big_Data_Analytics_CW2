@@ -7,13 +7,13 @@ event_hub_name = "shopping-events"
 # 2. Importing the necessary libraries
 import pandas as pd
 sales_df = pd.read_csv("consumer_electronics_sales_data.csv")
-sales_df.head().show()
+print(sales_df.head())
 # To clarify the total number
 print("Total records:", len(sales_df))
 
 # 3. Select the 3 necessary columns
 events_df = sales_df[["ProductID", "ProductCategory", "CustomerSatisfaction"]]
-events_df.head().show()
+print(events_df.head())
 
 # 4. Import the libraries
 import random
