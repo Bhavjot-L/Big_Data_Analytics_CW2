@@ -6,7 +6,7 @@ event_hub_name = "shopping-events"
 
 # 2. Importing the necessary libraries
 import pandas as pd
-sales_df = pd.read_csv("consumer_electronics_sales_data.csv")
+sales_df = pd.read_csv("Dataset/Raw/consumer_electronics_sales_data.csv")
 print(sales_df.head())
 # To clarify the total number
 print("Total records:", len(sales_df))
