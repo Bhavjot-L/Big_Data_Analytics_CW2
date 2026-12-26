@@ -69,8 +69,47 @@ print(val_df["PurchaseIntent"].value_counts(normalize=True) * 100)
 # It is to check whether both datasets retain a similar class distribution to the original dataset
 
 
+# 8. Import required libraries
+import os
+import shutil
+# Create the training folder
+os.makedirs("automl_train", exist_ok=True)
+# Copy the CSV into the folder
+shutil.copy("automl_train.csv", "automl_train")
+# Create the MLTable file
+with open("automl_train/MLTable", "w") as file:
+    file.write("""paths:
+  - file: ./automl_train.csv
+transformations:
+  - read_delimited:
+      delimiter: ","
+      header: all_files_same_headers
+      infer_column_types: true
+""")
+# Compress the folder
+shutil.make_archive("automl_train", "zip", "automl_train")
 
-# 8. Export training and validation datasets
-train_df.to_csv("automl_train.csv", index=False)
-val_df.to_csv("automl_validation.csv", index=False)
+
+# 9. Create the validation folder
+os.makedirs("automl_validation", exist_ok=True)
+# Copy the CSV into the folder
+shutil.copy("automl_validation.csv", "automl_validation")
+# Create the MLTable file
+with open("automl_validation/MLTable", "w") as file:
+    file.write("""paths:
+  - file: ./automl_validation.csv
+transformations:
+  - read_delimited:
+      delimiter: ","
+      header: all_files_same_headers
+      infer_column_types: true
+""")
+# Compress the folder
+shutil.make_archive("automl_validation", "zip", "automl_validation")
+
+
+# 10. Export training and validation datasets
+train_df.to_csv("automl_train.zip")
+val_df.to_csv("automl_validation.zip")
 print("Datasets exported successfully")
+
