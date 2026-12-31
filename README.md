@@ -37,4 +37,5 @@
 
 Temporary Azure resources should be deleted after execution and evidence collection (Screenshots) to minimise costs. Credentials must not be committed to the repository. The exported Silver dataset (silver_electronicssales.csv) should be placed in the root directory of the local repository for use in following phases.
 
-**Video Link**:
+**Video Link**: (Watch the video demonstrations): https://universityofwestminster-my.sharepoint.com/:v:/r/personal/w1972756_westminster_ac_uk/_layouts/15/stream.aspx?id=%2Fpersonal%2Fw1972756_westminster_ac_uk%2FDocuments%2FBig%20Data%20Coursework%202%20Demonstration%20Video%2FVideo_Demonstration.mp4&share=cQr_QWZ5x4OIQ4HorKB67y8ZEgUD0C6mvBtRkZrtN0wb7JL4CQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0
+
